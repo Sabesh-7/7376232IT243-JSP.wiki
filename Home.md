@@ -23,6 +23,8 @@ git config --list(Says username and user email)
 git init -We are initializing git into a directory to make it as repository.
 ![Screenshot 2024-09-14 112409](https://github.com/user-attachments/assets/6b7f5216-1b85-4a21-9440-91ff610c1df6)
 
-git add (filename)-To make file to move to staging area(which is a local repo)
+git add (filename)-To make file to move to staging area(which is a local repo)#local repo is your machine.
+git commit-m ""-To commit the changes happened before. This ensures that it is savesd at a point where we can go back also.(like a savepoint).
+
 
 
