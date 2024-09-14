@@ -1,0 +1,13 @@
+Welcome to the 7376232IT243-JSP wiki!
+# Install GIT HUB:
+Go the this link and install git:
+https://gitforwindows.org/
+To Know the version of your installed git go to command prompt and use the command-git --version
+![Screenshot 2024-09-14 102315](https://github.com/user-attachments/assets/3bfa2fcf-a593-4e01-8f30-f79de3b2ac20)
+
+# ## Configure github:
+git config --global user.name "SABESH@7"(github username)
+git config --global user.email sabeshpranith@gmail.com(github email)
+git config --list(Says username and user email)
+![Screenshot 2024-09-14 102455](https://github.com/user-attachments/assets/958d5e0e-7861-4593-b1fa-ed3c3b67d3f4)
+![Screenshot 2024-09-14 103635](https://github.com/user-attachments/assets/78e82666-08a7-4e65-9b5c-68fd6b1eb451)
