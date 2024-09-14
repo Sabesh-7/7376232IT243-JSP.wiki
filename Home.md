@@ -5,6 +5,7 @@ Welcome to the 7376232IT243-JSP wiki!
 Go the this link and install git:
 https://gitforwindows.org/
 To Know the version of your installed git go to command prompt and use the command- `git --version`
+
 ![Screenshot 2024-09-14 111438](https://github.com/user-attachments/assets/2849ba3a-9cce-45d8-b19e-497a16b2874f)
 
 ![Screenshot 2024-09-14 102315](https://github.com/user-attachments/assets/3bfa2fcf-a593-4e01-8f30-f79de3b2ac20)
